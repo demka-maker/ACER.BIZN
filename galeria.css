@@ -1,0 +1,107 @@
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    
+    /* Добавление фона */
+    background-image: url('tlo2.0.jpg'); /* Путь к файлу */
+    background-size: cover;              /* Растягивает фото на весь экран */
+    background-position: center;         /* Центрирует изображение */
+    background-attachment: fixed;        /* Фон остается на месте при скролле */
+    background-repeat: no-repeat;        /* Запрещает повторение картинки */
+    
+    background-color: #f9fbf9; 
+    color: #2d3436;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px; /* Расстояние между кнопками */
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase; /* Все буквы заглавные (по желанию) */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8); /* Тень для читаемости */
+      background-position: left;
+}
+
+  nav {
+    margin-top: 10px;
+  }
+
+
+nav a:hover {
+    color: #cccccc; /* Цвет при наведении */
+}
+
+/* Шапка сайта в стиле "Modern Eco" */
+header {
+    
+  background-image: url('tlo5.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: left;
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    border-bottom: 6px solid #4caf50; /* Яркая зеленая полоса */
+   margin-top: -30px;
+
+}
+header h1{
+    text-align:center;
+font-size: 2rem;
+margin-bottom: 10px;
+}
+* Общие стили страницы */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+}
+
+/* Шапка */
+header {
+  background-color: #0a3d62;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* Контейнер для медиа */
+.media-container {
+  display: flex;
+  flex-wrap: wrap; /* перенос на новую строку при маленьком экране */
+  gap: 20px; /* отступы между фото и видео */
+  max-width: 1200px;
+  margin: 20px auto; /* по центру страницы */
+  justify-content: center;
+}
+
+/* Фото и видео */
+.media-item {
+  max-width: 100%;
+  flex: 1 1 300px; /* минимальная ширина 300px */
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Видео адаптивно */
+video.media-item {
+  height: auto;
+}

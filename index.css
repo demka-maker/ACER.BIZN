@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+header {
+    background-image: url('ACER6.0.png'); 
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+
+    display: flex;
+    flex-direction: column; /* 👈 важно */
+    justify-content: flex-end;
+
+    padding: 20px;
+    box-sizing: border-box;
+    margin-top: -20px;
+ border-bottom: 6px solid #4caf50; /* Яркая зеленая полоса */
+}
+
+/* NAV */
+nav {
+    display: flex;
+    justify-content: space-between; /* 👈 магия */
+    align-items: center;
+    width: 100%;
+}
+
+/* Левая часть */
+.nav-left {
+    display: flex;
+    gap: 25px; /* расстояние между ссылками */
+}
+
+/* Правая часть */
+.nav-right {
+    display: flex;
+}
+
+/* Ссылки */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+}
+
+/* visited фикс (чтоб не было фиолетового) */
+nav a:visited {
+    color: white;
+}
+
+nav a:hover {
+    color: #cccccc;
+}
+
+body {
+    /* 1. Путь к твоему фото */
+    background-image: url('tlo.9.jpg');
+    
+    /* 2. Чтобы фото не размножалось плиткой */
+    background-repeat: no-repeat;
+    
+    /* 3. Чтобы фото было зафиксировано при скролле (опционально) */
+    background-attachment: fixed;
+    
+    /* 4. Чтобы фото растянулось на весь экран */
+    background-size: cover;
+    
+    /* 5. Центрируем картинку */
+    background-position: center;
+
+    /* Обнуляем отступы браузера по умолчанию */
+    margin: 0;
+    padding: 0;
+    
+    /* Цвет текста по умолчанию (лучше светлый, если фото темное) */
+    color: #333; 
+    font-family: Arial, sans-serif;
+}
+
+/* Стили для ссылок, чтобы их было четко видно */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px; /* Расстояние между кнопками */
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase; /* Все буквы заглавные (по желанию) */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8); /* Тень для читаемости */
+}
+
+nav a:hover {
+    color: #cccccc; /* Цвет при наведении */
+}
+
+
+
+/* MAIN */
+main {
+  max-width: 1000px;
+  margin: 0px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Заголовки */
+h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #4caf50;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Текст */
+p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* СПИСОК */
+ul {
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* КАРТИНКИ СПРАВА */
+.right-images {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.right-images img {
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* ЛЕЙАУТ (текст слева, картинки справа) */
+.content {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.text {
+  width: 60%;
+}
+
+.images {
+  width: 40%;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2e7d32;
+  color: white;
+  margin-top: 40px;
+}
